@@ -1,0 +1,2057 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "mIMS9",
+      "x": 0,
+      "y": 0,
+      "name": "Doctor Dashboard — Mbappé",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg-primary",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "j30a1",
+          "name": "Top Bar",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "$bg-card",
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "GFqpg",
+              "name": "Brand",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E3WeYS",
+                  "name": "Brand PREHAB",
+                  "fill": "$text-primary",
+                  "content": "PREHAB",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "k82iay",
+                  "name": "Brand Divider",
+                  "fill": "$text-tertiary",
+                  "content": "/",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 14,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "WuCiy",
+                  "name": "Brand SHA",
+                  "fill": "$accent",
+                  "content": "SHA",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 11,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DaUjd",
+              "name": "Nav Links",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LvoYA",
+                  "name": "Nav Squad",
+                  "fill": "$text-secondary",
+                  "content": "SQUAD",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "E4di7",
+                  "name": "Nav Review Queue",
+                  "fill": "$text-primary",
+                  "content": "REVIEW QUEUE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Om6S3",
+              "name": "Role Chip",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "d51nfw",
+                  "name": "Viewing As Label",
+                  "fill": "$text-tertiary",
+                  "content": "VIEWING AS",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "g2Flsh",
+                  "name": "Doctor Chip",
+                  "fill": "$bg-card-elevated",
+                  "cornerRadius": 4,
+                  "gap": 8,
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "e5kJaR",
+                      "name": "Avatar Dot",
+                      "fill": "$accent",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "yuARw",
+                      "name": "Doctor Name",
+                      "fill": "$text-primary",
+                      "content": "Dr. Camille Rousseau",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vsK5O",
+                      "name": "Role Tag",
+                      "fill": "$accent",
+                      "content": "DOCTOR",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 10,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "m4JQk",
+          "name": "Top Bar Divider",
+          "fill": "$border",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "VM9M1",
+          "name": "Profile Header",
+          "width": "fill_container",
+          "gap": 24,
+          "padding": [
+            32,
+            40
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "FuCmB",
+              "name": "Player Portrait",
+              "metadata": {
+                "type": "unsplash",
+                "username": "ventiviews",
+                "link": "https://unsplash.com/@ventiviews",
+                "author": "Venti Views"
+              },
+              "width": 88,
+              "height": 88,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1633106485795-306387d30cb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzM3MTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 8
+            },
+            {
+              "type": "frame",
+              "id": "jisRt",
+              "name": "Player Info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "y9q2w",
+                  "name": "Player Name Row",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SnL5r",
+                      "name": "Player Name",
+                      "fill": "$text-primary",
+                      "content": "Kylian Mbappé",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YcBHd",
+                      "name": "Status Pill",
+                      "fill": "$status-modified",
+                      "cornerRadius": 3,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tk0s9",
+                          "name": "Status Text",
+                          "fill": "$text-inverse",
+                          "content": "MODIFIED",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 10,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QlUmw",
+                  "name": "Player Meta",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VSOeK",
+                      "name": "Meta France",
+                      "fill": "$text-secondary",
+                      "content": "France",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J3pQZ",
+                      "name": "Meta Sep 1",
+                      "fill": "$text-tertiary",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dY5Wb",
+                      "name": "Meta No. 10",
+                      "fill": "$text-secondary",
+                      "content": "No. 10",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g6PJiT",
+                      "name": "Meta Sep 2",
+                      "fill": "$text-tertiary",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cXk2G",
+                      "name": "Meta Forward",
+                      "fill": "$text-secondary",
+                      "content": "Forward",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LoYDG",
+                      "name": "Meta Sep 3",
+                      "fill": "$text-tertiary",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Gax1M",
+                      "name": "Meta Real Madrid",
+                      "fill": "$text-secondary",
+                      "content": "Real Madrid",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wqxNt",
+                  "name": "Player Stats Line",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ftAwC",
+                      "name": "Stat Age 27",
+                      "fill": "$text-tertiary",
+                      "content": "Age 27",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h7JNU",
+                      "name": "Stat Sep 1",
+                      "fill": "$text-tertiary",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mDNhh",
+                      "name": "Stat 41 apps",
+                      "fill": "$text-tertiary",
+                      "content": "41 apps",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZvC8j",
+                      "name": "Stat Sep 2",
+                      "fill": "$text-tertiary",
+                      "content": "·",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zjTb7",
+                      "name": "Stat 3 490 min",
+                      "fill": "$text-tertiary",
+                      "content": "3 490 min",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "Y85oS",
+          "name": "Profile Divider",
+          "fill": "$border",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "wwS5j",
+          "name": "Main Content",
+          "width": "fill_container",
+          "gap": 32,
+          "padding": [
+            32,
+            40
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "p3uoN6",
+              "name": "Left Column",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mcU1z",
+                  "name": "Injury Risk Card",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "F7pziE",
+                      "name": "Risk Label",
+                      "fill": "$text-tertiary",
+                      "content": "INJURY RISK · SOFT-TISSUE (0–100)",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V5ntb",
+                      "name": "Risk Score Row",
+                      "gap": 16,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HyfLN",
+                          "name": "Risk Number",
+                          "fill": "$text-primary",
+                          "content": "73",
+                          "lineHeight": 0.85,
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 72,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cQH2m",
+                          "name": "Risk Meta",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Dh7Bi",
+                              "name": "High Pill",
+                              "fill": "$status-high",
+                              "cornerRadius": 3,
+                              "padding": [
+                                3,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xsYAQ",
+                                  "name": "High Text",
+                                  "fill": "#FFFFFF",
+                                  "content": "HIGH",
+                                  "fontFamily": "JetBrains Mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1.5
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "BMOSy",
+                              "name": "Updated Caption",
+                              "fill": "$text-tertiary",
+                              "content": "Updated 1m ago",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "XIMrn",
+                      "name": "Risk Divider",
+                      "fill": "$border-subtle",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "RxwWq",
+                      "name": "Risk Factors Label",
+                      "fill": "$text-tertiary",
+                      "content": "TOP RISK FACTORS",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eC1Qi",
+                      "name": "Risk Factors List",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mLMWu",
+                          "name": "Factor Sprint-load ramp +22%",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rpD9y",
+                              "name": "Arrow Sprint-load ramp +22%",
+                              "fill": "$status-high",
+                              "content": "↑",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nD8yp",
+                              "name": "Label Sprint-load ramp +22%",
+                              "fill": "$text-secondary",
+                              "content": "Sprint-load ramp +22%",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OXkWm",
+                          "name": "Factor Match congestion 4 in 10 days",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZJjog",
+                              "name": "Arrow Match congestion 4 in 10 days",
+                              "fill": "$status-high",
+                              "content": "↑",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "biqH3",
+                              "name": "Label Match congestion 4 in 10 days",
+                              "fill": "$text-secondary",
+                              "content": "Match congestion 4 in 10 days",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Ydaax",
+                          "name": "Factor Fatigue 7/10",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "w0EhHy",
+                              "name": "Arrow Fatigue 7/10",
+                              "fill": "$status-modified",
+                              "content": "↑",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KBI2d",
+                              "name": "Label Fatigue 7/10",
+                              "fill": "$text-secondary",
+                              "content": "Fatigue 7/10",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wtUdb",
+                          "name": "Factor Soreness right hamstring 6/10",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UoWXM",
+                              "name": "Arrow Soreness right hamstring 6/10",
+                              "fill": "$status-modified",
+                              "content": "↑",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gEvXu",
+                              "name": "Label Soreness right hamstring 6/10",
+                              "fill": "$text-secondary",
+                              "content": "Soreness right hamstring 6/10",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wk9aw",
+                          "name": "Factor Prior hamstring 2024",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ha50L",
+                              "name": "Arrow Prior hamstring 2024",
+                              "fill": "$text-tertiary",
+                              "content": "→",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MUWj0",
+                              "name": "Label Prior hamstring 2024",
+                              "fill": "$text-secondary",
+                              "content": "Prior hamstring 2024",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "CPlCW",
+                      "name": "Risk Footnote",
+                      "fill": "$text-tertiary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Model emits 0–1, displayed 0–100. Soft-tissue scope (hamstring / calf / thigh).",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e7a8IW",
+                  "name": "Clearance Status Card",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MRr54",
+                      "name": "Clearance Label",
+                      "fill": "$text-tertiary",
+                      "content": "CLEARANCE STATUS",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "z13L7",
+                      "name": "Clearance Heading",
+                      "fill": "$text-primary",
+                      "content": "Available — modified training",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RRzhY",
+                      "name": "AI Draft Block",
+                      "width": "fill_container",
+                      "fill": "$ai-bg",
+                      "cornerRadius": 6,
+                      "stroke": "$ai-border",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x8lnmB",
+                          "name": "AI Tag Row",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MpXwd",
+                              "name": "AI Tag",
+                              "fill": "$accent-dim",
+                              "cornerRadius": 3,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "TRB2P",
+                                  "name": "AI Tag Text",
+                                  "fill": "$accent",
+                                  "content": "AI-DRAFTED",
+                                  "fontFamily": "JetBrains Mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1.2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Xmmu1",
+                              "name": "Pending Review Text",
+                              "fill": "$status-modified",
+                              "content": "PENDING HUMAN REVIEW",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "D6Wak",
+                          "name": "AI Recommendation",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Soft-tissue risk elevated (73/100). Recommend reduced high-speed exposure for 48 h, eccentric hamstring loading, reassess before next selection.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nWEln",
+                          "name": "Action Buttons",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kV2dJ",
+                              "name": "Approve Button",
+                              "fill": "$accent",
+                              "cornerRadius": 4,
+                              "padding": [
+                                8,
+                                20
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rDO4B",
+                                  "name": "Approve Text",
+                                  "fill": "$text-inverse",
+                                  "content": "Approve",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qIvdL",
+                              "name": "Reject Button",
+                              "fill": "$bg-card-elevated",
+                              "cornerRadius": 4,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                8,
+                                20
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "RPRdK",
+                                  "name": "Reject Text",
+                                  "fill": "$text-secondary",
+                                  "content": "Reject",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "I39vFt",
+                              "name": "Modify Button",
+                              "fill": "$bg-card-elevated",
+                              "cornerRadius": 4,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "padding": [
+                                8,
+                                20
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hEFXK",
+                                  "name": "Modify Text",
+                                  "fill": "$text-secondary",
+                                  "content": "Modify",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Z37R9",
+                      "name": "Clearance Footnote",
+                      "fill": "$text-tertiary",
+                      "content": "The AI advises. Only a doctor decides.",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ne2ef",
+                  "name": "Injury History Card",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "b9vsp",
+                      "name": "History Label",
+                      "fill": "$text-tertiary",
+                      "content": "INJURY HISTORY",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sPoXJ",
+                      "name": "Timeline",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wLu7Z",
+                          "name": "Injury 2023-09",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "t8cLtv",
+                              "name": "Marker Col 2023-09",
+                              "width": 12,
+                              "layout": "vertical",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "mxVm7",
+                                  "name": "Marker 2023-09",
+                                  "fill": "$accent",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "HgDhl",
+                              "name": "Date 2023-09",
+                              "fill": "$text-tertiary",
+                              "content": "2023-09",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ie0Ok",
+                              "name": "Injury Hamstring strain, right",
+                              "fill": "$text-primary",
+                              "content": "Hamstring strain, right",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "lK0LV",
+                              "name": "Days 2023-09",
+                              "fill": "$text-tertiary",
+                              "content": "24 d out",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "uqdP8",
+                          "name": "Timeline Divider 0",
+                          "fill": "$border-subtle",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "l49YC",
+                          "name": "Injury 2022-02",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nNjEe",
+                              "name": "Marker Col 2022-02",
+                              "width": 12,
+                              "layout": "vertical",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "U2HTSu",
+                                  "name": "Marker 2022-02",
+                                  "fill": "$text-tertiary",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "m40YX",
+                              "name": "Date 2022-02",
+                              "fill": "$text-tertiary",
+                              "content": "2022-02",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "x08CT",
+                              "name": "Injury Ankle sprain",
+                              "fill": "$text-primary",
+                              "content": "Ankle sprain",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "UYga1",
+                              "name": "Days 2022-02",
+                              "fill": "$text-tertiary",
+                              "content": "12 d out",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "vqndM",
+                          "name": "Timeline Divider 1",
+                          "fill": "$border-subtle",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XUMaO",
+                          "name": "Injury 2021-11",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "padding": [
+                            12,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "AAfN1",
+                              "name": "Marker Col 2021-11",
+                              "width": 12,
+                              "layout": "vertical",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "dE1zF",
+                                  "name": "Marker 2021-11",
+                                  "fill": "$accent",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "dRsKA",
+                              "name": "Date 2021-11",
+                              "fill": "$text-tertiary",
+                              "content": "2021-11",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "wJwuQ",
+                              "name": "Injury Adductor strain",
+                              "fill": "$text-primary",
+                              "content": "Adductor strain",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "j3vWE",
+                              "name": "Days 2021-11",
+                              "fill": "$text-tertiary",
+                              "content": "9 d out",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "A095ee",
+                      "name": "History Note",
+                      "fill": "$text-tertiary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Lime marker = soft-tissue (relevant to current risk). Others = historical context.",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "fontStyle": "italic"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OcC6B",
+                  "name": "Clinical Notes Card",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WJ8Xx",
+                      "name": "Notes Label",
+                      "fill": "$text-tertiary",
+                      "content": "CLINICAL NOTES",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CH6Ya",
+                      "name": "Note Entry",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YEDGY",
+                          "name": "Note Header",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "g4xEdY",
+                              "name": "Note Date",
+                              "fill": "$text-tertiary",
+                              "content": "2026-06-11",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DucJs",
+                              "name": "Note Author",
+                              "fill": "$text-secondary",
+                              "content": "Dr. Rousseau",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "iLwNo",
+                          "name": "Note Content",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Reports right posterior-thigh tightness after high-speed efforts; pain-free walking. Monitor sprint exposure.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wkWj9",
+              "name": "Right Rail",
+              "width": 380,
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Dgxcd",
+                  "name": "Log Workload Form",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PEOsI",
+                      "name": "Workload Form Label",
+                      "fill": "$text-tertiary",
+                      "content": "LOG WORKLOAD ENTRY",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q3fMmu",
+                      "name": "Field SPRINT LOAD (AU)",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ofjq6",
+                          "name": "Label SPRINT LOAD (AU)",
+                          "fill": "$text-tertiary",
+                          "content": "SPRINT LOAD (AU)",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K9N1yl",
+                          "name": "Input SPRINT LOAD (AU)",
+                          "width": "fill_container",
+                          "fill": "$bg-input",
+                          "cornerRadius": 4,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QEIq5",
+                              "name": "Placeholder SPRINT LOAD (AU)",
+                              "fill": "$text-tertiary",
+                              "content": "0",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B3YCJ",
+                      "name": "Field SLEEP LAST NIGHT (H)",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SL5wH",
+                          "name": "Label SLEEP LAST NIGHT (H)",
+                          "fill": "$text-tertiary",
+                          "content": "SLEEP LAST NIGHT (H)",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "D9QxCo",
+                          "name": "Input SLEEP LAST NIGHT (H)",
+                          "width": "fill_container",
+                          "fill": "$bg-input",
+                          "cornerRadius": 4,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jdps4",
+                              "name": "Placeholder SLEEP LAST NIGHT (H)",
+                              "fill": "$text-tertiary",
+                              "content": "0.0",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zScew",
+                      "name": "Field Fatigue",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W8PZPf",
+                          "name": "Label Fatigue",
+                          "fill": "$text-tertiary",
+                          "content": "SUBJECTIVE FATIGUE (0–10)",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y0Cm7h",
+                          "name": "Slider Row",
+                          "width": "fill_container",
+                          "gap": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jpCrx",
+                              "name": "Slider Min",
+                              "fill": "$text-tertiary",
+                              "content": "0",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qvwRM",
+                              "name": "Slider Track",
+                              "width": "fill_container",
+                              "height": 6,
+                              "fill": "$bg-input",
+                              "cornerRadius": 3,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "cornerRadius": 3,
+                                  "id": "KcUHP",
+                                  "x": 0,
+                                  "y": 0,
+                                  "name": "Slider Fill",
+                                  "fill": "$accent",
+                                  "width": 180,
+                                  "height": 6
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "jaC2H",
+                                  "x": 172,
+                                  "y": -5,
+                                  "name": "Slider Thumb",
+                                  "fill": "$accent",
+                                  "width": 16,
+                                  "height": 16,
+                                  "stroke": "$bg-primary",
+                                  "strokeWidth": 2
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Mphg8",
+                              "name": "Slider Max",
+                              "fill": "$text-tertiary",
+                              "content": "10",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lFFOr",
+                      "name": "Field Clinical Note",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MpLGK",
+                          "name": "Label Clinical Note",
+                          "fill": "$text-tertiary",
+                          "content": "CLINICAL NOTE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lJ84B",
+                          "name": "Textarea Clinical Note",
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "$bg-input",
+                          "cornerRadius": 4,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UVmk1",
+                              "name": "Textarea Placeholder",
+                              "fill": "$text-tertiary",
+                              "content": "Add observation…",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "odJp0",
+                      "name": "Save Button",
+                      "width": "fill_container",
+                      "fill": "$accent",
+                      "cornerRadius": 4,
+                      "padding": [
+                        12,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VB8MQ",
+                          "name": "Save Button Text",
+                          "fill": "$text-inverse",
+                          "content": "Save & Recalculate",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bmZN4",
+                  "name": "Sprint Load Chart",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Mn909",
+                      "name": "Chart Label",
+                      "fill": "$text-tertiary",
+                      "content": "SPRINT-LOAD · LAST 14 DAYS",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vggBJ",
+                      "name": "Chart Area",
+                      "width": "fill_container",
+                      "height": 120,
+                      "gap": 4,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "ARCg8",
+                          "name": "Bar d-13",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 39
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "yqfBg",
+                          "name": "Bar d-12",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 55
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "r4zgFQ",
+                          "name": "Bar d-11",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 77
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "c66EHd",
+                          "name": "Bar d-10",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 50
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "bwLSS",
+                          "name": "Bar d-9",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 66
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "CHe7U",
+                          "name": "Bar d-8",
+                          "fill": "$accent",
+                          "width": "fill_container",
+                          "height": 88
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "jNE86",
+                          "name": "Bar d-7",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 61
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "B7fNk5",
+                          "name": "Bar d-6",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 44
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "sV4wp",
+                          "name": "Bar d-5",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 72
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "kCbKZ",
+                          "name": "Bar d-4",
+                          "fill": "$accent",
+                          "width": "fill_container",
+                          "height": 99
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "YeftM",
+                          "name": "Bar d-3",
+                          "fill": "$bg-card-elevated",
+                          "width": "fill_container",
+                          "height": 83
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "p9GMn",
+                          "name": "Bar d-2",
+                          "fill": "$accent",
+                          "width": "fill_container",
+                          "height": 94
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": [
+                            2,
+                            2,
+                            0,
+                            0
+                          ],
+                          "id": "DHK6G",
+                          "name": "Bar d-1",
+                          "fill": "$accent",
+                          "width": "fill_container",
+                          "height": 105
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y2gkG",
+                      "name": "Chart X Labels",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DBzf7",
+                          "name": "XLabel d-13",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "13",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q5HAOP",
+                          "name": "XLabel d-12",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "12",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mDZdj",
+                          "name": "XLabel d-11",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "11",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BzKQw",
+                          "name": "XLabel d-10",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "10",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "laQaX",
+                          "name": "XLabel d-9",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "9",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oVliW",
+                          "name": "XLabel d-8",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "8",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Tjs9V",
+                          "name": "XLabel d-7",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "7",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IOpJd",
+                          "name": "XLabel d-6",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "6",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q5voiB",
+                          "name": "XLabel d-5",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "5",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ktGZF",
+                          "name": "XLabel d-4",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "4",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T0Xws",
+                          "name": "XLabel d-3",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "3",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "K6JHHL",
+                          "name": "XLabel d-2",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YxMpx",
+                          "name": "XLabel d-1",
+                          "fill": "$text-tertiary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "1",
+                          "textAlign": "center",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "cfZuB",
+                      "name": "Chart Note",
+                      "fill": "$text-tertiary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Bars ≥ 80 au highlighted. Ramp trend: +22%",
+                      "fontFamily": "Inter",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "xJkaG",
+          "name": "Footer Divider",
+          "fill": "$border-subtle",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "SJJYw",
+          "name": "Footer",
+          "width": "fill_container",
+          "padding": [
+            16,
+            40
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "rv7cZ",
+              "name": "Footer Text",
+              "fill": "$text-tertiary",
+              "content": "INJURYSHIELD AI · STAFF CONSOLE · DEMO DATA",
+              "fontFamily": "JetBrains Mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 1.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#BFFF00"
+    },
+    "accent-dim": {
+      "type": "color",
+      "value": "#BFFF0033"
+    },
+    "ai-bg": {
+      "type": "color",
+      "value": "#1A1A2E"
+    },
+    "ai-border": {
+      "type": "color",
+      "value": "#2E2E50"
+    },
+    "bg-card": {
+      "type": "color",
+      "value": "#111114"
+    },
+    "bg-card-elevated": {
+      "type": "color",
+      "value": "#18181C"
+    },
+    "bg-input": {
+      "type": "color",
+      "value": "#1A1A1E"
+    },
+    "bg-primary": {
+      "type": "color",
+      "value": "#0A0A0C"
+    },
+    "border": {
+      "type": "color",
+      "value": "#2A2A30"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#1E1E24"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "status-high": {
+      "type": "color",
+      "value": "#FF4444"
+    },
+    "status-modified": {
+      "type": "color",
+      "value": "#FFB800"
+    },
+    "status-ok": {
+      "type": "color",
+      "value": "#22C55E"
+    },
+    "text-inverse": {
+      "type": "color",
+      "value": "#0A0A0C"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#F0F0F0"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#8A8A96"
+    },
+    "text-tertiary": {
+      "type": "color",
+      "value": "#5A5A66"
+    }
+  }
+}

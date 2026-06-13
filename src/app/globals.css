@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #08090b;
+  color: #eef0ec;
+}
+
+body {
+  font-family: var(--font-sans), ui-sans-serif, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c8f53c;
+  color: #08090b;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1a1d23 #08090b;
+}
+
+@layer utilities {
+  .label {
+    font-family: var(--font-mono), monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.6875rem;
+    color: #7a8090;
+  }
+}

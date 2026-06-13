@@ -1,0 +1,2008 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "k1zxPW",
+      "x": 0,
+      "y": 0,
+      "name": "Doctor Dashboard",
+      "clip": true,
+      "width": 1440,
+      "height": 1080,
+      "fill": "$bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "iQ9AA",
+          "name": "Top Bar",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "$bg-topbar",
+          "stroke": "$border",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kEgmn",
+              "name": "App Logo",
+              "fill": "$primary",
+              "content": "prehab",
+              "fontFamily": "$font-main",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "f7vV1",
+              "name": "Role Badge",
+              "fill": "$primary-light",
+              "cornerRadius": 12,
+              "gap": 6,
+              "padding": [
+                4,
+                12
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "bmcAS",
+                  "name": "Badge Icon",
+                  "width": 14,
+                  "height": 14,
+                  "icon": "stethoscope",
+                  "library": "lucide",
+                  "fill": "$primary"
+                },
+                {
+                  "type": "text",
+                  "id": "RhEXP",
+                  "name": "Badge Label",
+                  "fill": "$primary",
+                  "content": "Doctor",
+                  "fontFamily": "$font-main",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FOYLB",
+          "name": "Body",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Uvw4U",
+              "name": "Sidebar",
+              "width": 240,
+              "height": "fill_container",
+              "fill": "$bg-sidebar",
+              "layout": "vertical",
+              "gap": 2,
+              "padding": [
+                24,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "i0wUs",
+                  "name": "Nav Players",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "$sidebar-active-bg",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "PY5iZ",
+                      "name": "Players Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "users",
+                      "library": "lucide",
+                      "fill": "$text-sidebar-active"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bQZdh",
+                      "name": "Players Label",
+                      "fill": "$text-sidebar-active",
+                      "content": "Players",
+                      "fontFamily": "$font-main",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Jzijt",
+                  "name": "Nav Risk Review",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#00000000",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "n1LGd",
+                      "name": "Risk Review Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "shield-alert",
+                      "library": "lucide",
+                      "fill": "$text-sidebar"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w34iO5",
+                      "name": "Risk Review Label",
+                      "fill": "$text-sidebar",
+                      "content": "Risk Review",
+                      "fontFamily": "$font-main",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "owhgA",
+                  "name": "Nav Clearance",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#00000000",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "gz7qb",
+                      "name": "Clearance Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "clipboard-check",
+                      "library": "lucide",
+                      "fill": "$text-sidebar"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MPuxa",
+                      "name": "Clearance Label",
+                      "fill": "$text-sidebar",
+                      "content": "Clearance",
+                      "fontFamily": "$font-main",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vmXPv",
+                  "name": "Nav Rehab Plans",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#00000000",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "GhhYg",
+                      "name": "Rehab Plans Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "file-text",
+                      "library": "lucide",
+                      "fill": "$text-sidebar"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m9XV2",
+                      "name": "Rehab Plans Label",
+                      "fill": "$text-sidebar",
+                      "content": "Rehab Plans",
+                      "fontFamily": "$font-main",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J2HlJA",
+                  "name": "Nav Notes",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "#00000000",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "SNCuv",
+                      "name": "Notes Icon",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "message-square",
+                      "library": "lucide",
+                      "fill": "$text-sidebar"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DLY6x",
+                      "name": "Notes Label",
+                      "fill": "$text-sidebar",
+                      "content": "Notes",
+                      "fontFamily": "$font-main",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b4srHv",
+              "name": "Main Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "g3tpA",
+                  "name": "Player Profile",
+                  "width": "fill_container",
+                  "fill": "$bg-surface",
+                  "cornerRadius": 10,
+                  "stroke": "$border-light",
+                  "strokeWidth": 1,
+                  "gap": 20,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "ZBR9D",
+                      "name": "Avatar",
+                      "fill": "$primary-light",
+                      "width": 64,
+                      "height": 64
+                    },
+                    {
+                      "type": "text",
+                      "id": "P7zVUr",
+                      "layoutPosition": "absolute",
+                      "x": 18,
+                      "y": 18,
+                      "name": "Avatar Initials",
+                      "fill": "$primary",
+                      "content": "ML",
+                      "fontFamily": "$font-main",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CPnsq",
+                      "name": "Player Info",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m6k8l",
+                          "name": "Name Row",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZvUi0",
+                              "name": "Player Name",
+                              "fill": "$text-primary",
+                              "content": "Marco López",
+                              "fontFamily": "$font-main",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zAB3u",
+                              "name": "Country Badge",
+                              "fill": "#EDF2F7",
+                              "cornerRadius": 4,
+                              "gap": 4,
+                              "padding": [
+                                2,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LI4Wp",
+                                  "name": "Country Flag",
+                                  "fill": "$text-primary",
+                                  "content": "🇲🇽",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qXFH0",
+                                  "name": "Country Name",
+                                  "fill": "$text-secondary",
+                                  "content": "Mexico",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "An0Mh",
+                          "name": "Meta Row",
+                          "gap": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wc54g",
+                              "name": "Position Meta",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "qX4Q7",
+                                  "name": "Position Label",
+                                  "fill": "$text-secondary",
+                                  "content": "Position:",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "vwrgV",
+                                  "name": "Position Value",
+                                  "fill": "$text-primary",
+                                  "content": "Central Midfielder",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "i9jdl",
+                              "name": "Age Meta",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Xbaw6",
+                                  "name": "Age Label",
+                                  "fill": "$text-secondary",
+                                  "content": "Age:",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WbmF1",
+                                  "name": "Age Value",
+                                  "fill": "$text-primary",
+                                  "content": "26",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fRQtK",
+                              "name": "Club Meta",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "d4rz4q",
+                                  "name": "Club Label",
+                                  "fill": "$text-secondary",
+                                  "content": "Club:",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Tb6KN",
+                                  "name": "Club Value",
+                                  "fill": "$text-primary",
+                                  "content": "Club América",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "whOM8",
+                      "name": "Status Badge",
+                      "fill": "$bg-risk-low",
+                      "cornerRadius": 16,
+                      "gap": 6,
+                      "padding": [
+                        6,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "wyE4R",
+                          "name": "Status Dot",
+                          "fill": "$accent-green",
+                          "width": 8,
+                          "height": 8
+                        },
+                        {
+                          "type": "text",
+                          "id": "i2xGK",
+                          "name": "Status Text",
+                          "fill": "#276749",
+                          "content": "Active",
+                          "fontFamily": "$font-main",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WtGFT",
+                  "name": "Mid Row",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "c191q3",
+                      "name": "Injury Risk Card",
+                      "width": "fill_container",
+                      "fill": "$bg-surface",
+                      "cornerRadius": 10,
+                      "stroke": "$border-light",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HPRDo",
+                          "name": "Risk Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CLlSW",
+                              "name": "Risk Title",
+                              "fill": "$text-primary",
+                              "content": "Injury Risk Assessment",
+                              "fontFamily": "$font-main",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Tz3Ys",
+                              "name": "Risk Level Badge",
+                              "fill": "$bg-risk-moderate",
+                              "cornerRadius": 12,
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "qEhjp",
+                                  "name": "Risk Level Text",
+                                  "fill": "$accent-amber",
+                                  "content": "MODERATE",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JTuVv",
+                          "name": "Risk Score Row",
+                          "width": "fill_container",
+                          "gap": 20,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "OWzMZ",
+                              "name": "Score Circle",
+                              "width": 80,
+                              "height": 80,
+                              "fill": "#FFF4E5",
+                              "cornerRadius": 40,
+                              "stroke": "$accent-amber",
+                              "strokeWidth": 3,
+                              "layout": "vertical",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cf9Cs",
+                                  "name": "Score Number",
+                                  "fill": "$accent-amber",
+                                  "content": "64",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 28,
+                                  "fontWeight": "800"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "R9N6Hy",
+                              "name": "Score Description",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Q9mHU5",
+                                  "name": "Score Label",
+                                  "fill": "$text-secondary",
+                                  "content": "Composite Risk Score",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "G2t79",
+                                  "name": "Score Subtext",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Based on training load, injury history & biomechanics",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TViTO",
+                          "name": "Factors Block",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "H2auRv",
+                              "name": "Factors Title",
+                              "fill": "$text-primary",
+                              "content": "Top Contributing Factors",
+                              "fontFamily": "$font-main",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "RkPfy",
+                              "name": "Hamstring overload index",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "O7KtV",
+                                  "name": "Hamstring overload index Label",
+                                  "fill": "$text-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": 200,
+                                  "content": "Hamstring overload index",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "yClO2",
+                                  "name": "Hamstring overload index Bar BG",
+                                  "width": 120,
+                                  "height": 8,
+                                  "fill": "$border-light",
+                                  "cornerRadius": 4,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "H6YqAu",
+                                      "x": 0,
+                                      "y": 0,
+                                      "name": "Hamstring overload index Bar Fill",
+                                      "fill": "$accent-red",
+                                      "width": 94,
+                                      "height": 8
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "OSchd",
+                                  "name": "Hamstring overload index Pct",
+                                  "fill": "$text-secondary",
+                                  "content": "78%",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Q4KYO",
+                              "name": "Acute:chronic workload ratio",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ED0az",
+                                  "name": "Acute:chronic workload ratio Label",
+                                  "fill": "$text-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": 200,
+                                  "content": "Acute:chronic workload ratio",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "GYRjm",
+                                  "name": "Acute:chronic workload ratio Bar BG",
+                                  "width": 120,
+                                  "height": 8,
+                                  "fill": "$border-light",
+                                  "cornerRadius": 4,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "T6HQec",
+                                      "x": 0,
+                                      "y": 0,
+                                      "name": "Acute:chronic workload ratio Bar Fill",
+                                      "fill": "$accent-amber",
+                                      "width": 74,
+                                      "height": 8
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "n0pqT8",
+                                  "name": "Acute:chronic workload ratio Pct",
+                                  "fill": "$text-secondary",
+                                  "content": "62%",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NtHZ1",
+                              "name": "Previous ACL repair (2023)",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "QQInD",
+                                  "name": "Previous ACL repair (2023) Label",
+                                  "fill": "$text-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": 200,
+                                  "content": "Previous ACL repair (2023)",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "WEpKa",
+                                  "name": "Previous ACL repair (2023) Bar BG",
+                                  "width": 120,
+                                  "height": 8,
+                                  "fill": "$border-light",
+                                  "cornerRadius": 4,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "O6Ubxf",
+                                      "x": 0,
+                                      "y": 0,
+                                      "name": "Previous ACL repair (2023) Bar Fill",
+                                      "fill": "$accent-amber",
+                                      "width": 66,
+                                      "height": 8
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xEFod",
+                                  "name": "Previous ACL repair (2023) Pct",
+                                  "fill": "$text-secondary",
+                                  "content": "55%",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jlzV8",
+                              "name": "Sleep quality deficit",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OjXCt",
+                                  "name": "Sleep quality deficit Label",
+                                  "fill": "$text-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": 200,
+                                  "content": "Sleep quality deficit",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "YfkGi",
+                                  "name": "Sleep quality deficit Bar BG",
+                                  "width": 120,
+                                  "height": 8,
+                                  "fill": "$border-light",
+                                  "cornerRadius": 4,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 4,
+                                      "id": "po1Nj",
+                                      "x": 0,
+                                      "y": 0,
+                                      "name": "Sleep quality deficit Bar Fill",
+                                      "fill": "$primary",
+                                      "width": 49,
+                                      "height": 8
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zIOsG",
+                                  "name": "Sleep quality deficit Pct",
+                                  "fill": "$text-secondary",
+                                  "content": "41%",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tv91Q",
+                      "name": "Injury History",
+                      "width": "fill_container",
+                      "fill": "$bg-surface",
+                      "cornerRadius": 10,
+                      "stroke": "$border-light",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "P4kga",
+                          "name": "Timeline Title",
+                          "fill": "$text-primary",
+                          "content": "Injury History",
+                          "fontFamily": "$font-main",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U1GCw",
+                          "name": "Injury Mar 2024",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "q4p4Xu",
+                              "name": "Dot Col 0",
+                              "width": 12,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "oHq8U",
+                                  "name": "Dot 0",
+                                  "fill": "$accent-red",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "bjOvt",
+                                  "name": "Line 0",
+                                  "fill": "$border",
+                                  "width": 2,
+                                  "height": 40
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lItiC",
+                              "name": "Detail Mar 2024",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "kdrLm",
+                                  "name": "Detail Top 0",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "jk30T",
+                                      "name": "Injury Name 0",
+                                      "fill": "$text-primary",
+                                      "content": "Grade II Hamstring Strain",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "B3ifd",
+                                      "name": "Injury Date 0",
+                                      "fill": "$text-secondary",
+                                      "content": "Mar 2024",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "GJ985",
+                                  "name": "Detail Bottom 0",
+                                  "gap": 16,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ZGITb",
+                                      "name": "Area 0",
+                                      "fill": "$text-secondary",
+                                      "content": "Right leg",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Jnshp",
+                                      "name": "Duration 0",
+                                      "fill": "$text-secondary",
+                                      "content": "6 weeks recovery",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "szSIx",
+                          "name": "Injury Nov 2023",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bKjw2",
+                              "name": "Dot Col 1",
+                              "width": 12,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "NAnUK",
+                                  "name": "Dot 1",
+                                  "fill": "$accent-red",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "m9c9m",
+                                  "name": "Line 1",
+                                  "fill": "$border",
+                                  "width": 2,
+                                  "height": 40
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ifuTU",
+                              "name": "Detail Nov 2023",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Aanwf",
+                                  "name": "Detail Top 1",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "qYC4p",
+                                      "name": "Injury Name 1",
+                                      "fill": "$text-primary",
+                                      "content": "ACL Reconstruction",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "j8weZ",
+                                      "name": "Injury Date 1",
+                                      "fill": "$text-secondary",
+                                      "content": "Nov 2023",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Y4q7Gb",
+                                  "name": "Detail Bottom 1",
+                                  "gap": 16,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "VotGS",
+                                      "name": "Area 1",
+                                      "fill": "$text-secondary",
+                                      "content": "Left knee",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Twdso",
+                                      "name": "Duration 1",
+                                      "fill": "$text-secondary",
+                                      "content": "9 months recovery",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "g0z688",
+                          "name": "Injury Jun 2023",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ASAAs",
+                              "name": "Dot Col 2",
+                              "width": 12,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "kxN3I",
+                                  "name": "Dot 2",
+                                  "fill": "$accent-amber",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "De6Ly",
+                                  "name": "Line 2",
+                                  "fill": "$border",
+                                  "width": 2,
+                                  "height": 40
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "u50ng",
+                              "name": "Detail Jun 2023",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "asAYP",
+                                  "name": "Detail Top 2",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fS3aC",
+                                      "name": "Injury Name 2",
+                                      "fill": "$text-primary",
+                                      "content": "Ankle Sprain",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "NqmUm",
+                                      "name": "Injury Date 2",
+                                      "fill": "$text-secondary",
+                                      "content": "Jun 2023",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "k6uem",
+                                  "name": "Detail Bottom 2",
+                                  "gap": 16,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fpoW7",
+                                      "name": "Area 2",
+                                      "fill": "$text-secondary",
+                                      "content": "Right ankle",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "CvpQ6",
+                                      "name": "Duration 2",
+                                      "fill": "$text-secondary",
+                                      "content": "3 weeks recovery",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hUNkW",
+                          "name": "Injury Jan 2023",
+                          "width": "fill_container",
+                          "gap": 14,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kxMBt",
+                              "name": "Dot Col 3",
+                              "width": 12,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                0,
+                                0,
+                                0
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "b0V94O",
+                                  "name": "Dot 3",
+                                  "fill": "$accent-green",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GcfQX",
+                              "name": "Detail Jan 2023",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "pZHPj",
+                                  "name": "Detail Top 3",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "hqtNm",
+                                      "name": "Injury Name 3",
+                                      "fill": "$text-primary",
+                                      "content": "Muscle Fatigue",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "yUwtI",
+                                      "name": "Injury Date 3",
+                                      "fill": "$text-secondary",
+                                      "content": "Jan 2023",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "P4iiT",
+                                  "name": "Detail Bottom 3",
+                                  "gap": 16,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "IPeMR",
+                                      "name": "Area 3",
+                                      "fill": "$text-secondary",
+                                      "content": "Quadriceps",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Tiy3S",
+                                      "name": "Duration 3",
+                                      "fill": "$text-secondary",
+                                      "content": "1 week recovery",
+                                      "fontFamily": "$font-main",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ryKEX",
+                  "name": "Bottom Row",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "U8RyX2",
+                      "name": "Medical Notes",
+                      "width": "fill_container",
+                      "fill": "$bg-surface",
+                      "cornerRadius": 10,
+                      "stroke": "$border-light",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nAbin",
+                          "name": "Notes Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t0JQQG",
+                              "name": "Notes Title",
+                              "fill": "$text-primary",
+                              "content": "Medical Notes",
+                              "fontFamily": "$font-main",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "W8HQyQ",
+                              "name": "Add Note Btn",
+                              "fill": "$primary",
+                              "cornerRadius": 6,
+                              "gap": 6,
+                              "padding": [
+                                6,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "VkYu8",
+                                  "name": "Add Icon",
+                                  "width": 14,
+                                  "height": 14,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-inverse"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "sT8XK",
+                                  "name": "Add Note Label",
+                                  "fill": "$text-inverse",
+                                  "content": "Add Note",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GMLsu",
+                          "name": "Note Jun 10, 2024",
+                          "width": "fill_container",
+                          "stroke": "$border-light",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            0,
+                            0,
+                            12,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "JEQOW",
+                              "name": "Note Meta Jun 10, 2024",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ShQNJ",
+                                  "name": "Note Date Jun 10, 2024",
+                                  "fill": "$text-secondary",
+                                  "content": "Jun 10, 2024",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "CICGa",
+                                  "name": "Note Author Jun 10, 2024",
+                                  "fill": "$primary",
+                                  "content": "Dr. García",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ien6G",
+                              "name": "Note Text Jun 10, 2024",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Patient reports mild tightness in right hamstring during acceleration drills. Recommended reduced intensity for 48h. MRI scheduled if symptoms persist.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-main",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sWiL3",
+                          "name": "Note Jun 3, 2024",
+                          "width": "fill_container",
+                          "stroke": "$border-light",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            0,
+                            0,
+                            12,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "uyNNE",
+                              "name": "Note Meta Jun 3, 2024",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UFIuA",
+                                  "name": "Note Date Jun 3, 2024",
+                                  "fill": "$text-secondary",
+                                  "content": "Jun 3, 2024",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "i7TIta",
+                                  "name": "Note Author Jun 3, 2024",
+                                  "fill": "$primary",
+                                  "content": "Dr. García",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Lc58n",
+                              "name": "Note Text Jun 3, 2024",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Follow-up post ACL rehab — ROM fully restored, functional strength at 92% of baseline. Cleared for full contact training with monitoring.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-main",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UjpNZ",
+                          "name": "Note May 20, 2024",
+                          "width": "fill_container",
+                          "stroke": "$border-light",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            0,
+                            0,
+                            12,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "lxZCL",
+                              "name": "Note Meta May 20, 2024",
+                              "gap": 12,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nFtIQ",
+                                  "name": "Note Date May 20, 2024",
+                                  "fill": "$text-secondary",
+                                  "content": "May 20, 2024",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "iCpxv",
+                                  "name": "Note Author May 20, 2024",
+                                  "fill": "$primary",
+                                  "content": "Dr. Rodríguez",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "FOZVr",
+                              "name": "Note Text May 20, 2024",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Sleep tracking data shows avg 5.8h/night over past 2 weeks. Discussed sleep hygiene protocols. Referred to sports psychologist.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-main",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "b6tVAK",
+                      "name": "Clearance Status",
+                      "width": "fill_container",
+                      "fill": "$bg-surface",
+                      "cornerRadius": 10,
+                      "stroke": "$border-light",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 20,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yZQ6z",
+                          "name": "Clearance Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Wygzf",
+                              "name": "Clearance Title",
+                              "fill": "$text-primary",
+                              "content": "Clearance Status",
+                              "fontFamily": "$font-main",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "l5DCRl",
+                              "name": "Pending Badge",
+                              "fill": "$bg-risk-moderate",
+                              "cornerRadius": 12,
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "k2JWf",
+                                  "name": "Pending Text",
+                                  "fill": "$accent-amber",
+                                  "content": "PENDING REVIEW",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y3Sun",
+                          "name": "AI Recommendation",
+                          "width": "fill_container",
+                          "fill": "$primary-light",
+                          "cornerRadius": 8,
+                          "stroke": "$primary",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "O1RJ17",
+                              "name": "AI Header",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "kr021",
+                                  "name": "AI Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "icon": "brain",
+                                  "library": "lucide",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XXJIg",
+                                  "name": "AI Label",
+                                  "fill": "$primary",
+                                  "content": "InjuryShield AI Recommendation",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 13,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "n9KxZ2",
+                              "name": "AI Summary",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Recommend conditional clearance with modified training protocol. Player shows adequate recovery markers (ROM 98%, strength 92%) but elevated hamstring overload index (78%) warrants reduced sprint volume for 2 additional weeks. Suggest re-evaluation on Jun 24.",
+                              "lineHeight": 1.5,
+                              "fontFamily": "$font-main",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YHMDh",
+                              "name": "Confidence Row",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "uJySF",
+                                  "name": "Conf Label",
+                                  "fill": "$text-secondary",
+                                  "content": "Model Confidence:",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "d4B25E",
+                                  "name": "Conf Bar BG",
+                                  "width": 80,
+                                  "height": 6,
+                                  "fill": "$border",
+                                  "cornerRadius": 3,
+                                  "layout": "none",
+                                  "children": [
+                                    {
+                                      "type": "rectangle",
+                                      "cornerRadius": 3,
+                                      "id": "EI4ae",
+                                      "x": 0,
+                                      "y": 0,
+                                      "name": "Conf Bar Fill",
+                                      "fill": "$primary",
+                                      "width": 66,
+                                      "height": 6
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "c4lLgI",
+                                  "name": "Conf Value",
+                                  "fill": "$primary",
+                                  "content": "82%",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 11,
+                                  "fontWeight": "700"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oOeYB",
+                          "name": "Action Buttons",
+                          "width": "fill_container",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "UteWD",
+                              "name": "Approve Btn",
+                              "width": "fill_container",
+                              "height": 40,
+                              "fill": "$accent-green",
+                              "cornerRadius": 8,
+                              "gap": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "yMvU5",
+                                  "name": "Approve Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "icon": "check",
+                                  "library": "lucide",
+                                  "fill": "$text-inverse"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xsq7Z",
+                                  "name": "Approve Label",
+                                  "fill": "$text-inverse",
+                                  "content": "Approve",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fuQEL",
+                              "name": "Reject Btn",
+                              "width": "fill_container",
+                              "height": 40,
+                              "fill": "$bg-surface",
+                              "cornerRadius": 8,
+                              "stroke": "$accent-red",
+                              "strokeWidth": 1.5,
+                              "gap": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "LjzYz",
+                                  "name": "Reject Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "icon": "x",
+                                  "library": "lucide",
+                                  "fill": "$accent-red"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "BRf88",
+                                  "name": "Reject Label",
+                                  "fill": "$accent-red",
+                                  "content": "Reject",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "sePyY",
+                              "name": "Modify Btn",
+                              "width": "fill_container",
+                              "height": 40,
+                              "fill": "$bg-surface",
+                              "cornerRadius": 8,
+                              "stroke": "$primary",
+                              "strokeWidth": 1.5,
+                              "gap": 8,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "I9a4n",
+                                  "name": "Modify Icon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "icon": "pencil",
+                                  "library": "lucide",
+                                  "fill": "$primary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "nSR9M",
+                                  "name": "Modify Label",
+                                  "fill": "$primary",
+                                  "content": "Modify",
+                                  "fontFamily": "$font-main",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "r0N4W",
+                          "name": "Last Updated",
+                          "fill": "$text-secondary",
+                          "content": "Last updated: Jun 12, 2024 — 14:32 UTC",
+                          "fontFamily": "$font-main",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent-amber": {
+      "type": "color",
+      "value": "#DD6B20"
+    },
+    "accent-green": {
+      "type": "color",
+      "value": "#38A169"
+    },
+    "accent-red": {
+      "type": "color",
+      "value": "#E53E3E"
+    },
+    "bg-hover": {
+      "type": "color",
+      "value": "#E8EFF6"
+    },
+    "bg-page": {
+      "type": "color",
+      "value": "#F0F4F8"
+    },
+    "bg-risk-high": {
+      "type": "color",
+      "value": "#FDECEC"
+    },
+    "bg-risk-low": {
+      "type": "color",
+      "value": "#E6F7ED"
+    },
+    "bg-risk-moderate": {
+      "type": "color",
+      "value": "#FFF4E5"
+    },
+    "bg-sidebar": {
+      "type": "color",
+      "value": "#1B2A4A"
+    },
+    "bg-surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "bg-topbar": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "border": {
+      "type": "color",
+      "value": "#E2E8F0"
+    },
+    "border-light": {
+      "type": "color",
+      "value": "#EDF2F7"
+    },
+    "font-main": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#2B6CB0"
+    },
+    "primary-light": {
+      "type": "color",
+      "value": "#EBF4FF"
+    },
+    "sidebar-active-bg": {
+      "type": "color",
+      "value": "#2B6CB0"
+    },
+    "text-inverse": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#1A202C"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#718096"
+    },
+    "text-sidebar": {
+      "type": "color",
+      "value": "#A0AEC0"
+    },
+    "text-sidebar-active": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  }
+}
